@@ -1,0 +1,12 @@
+# 构建产物
+build/
+lib/
+.cache/
+.vscode/
+
+# 编译中间文件
+*.o
+*.a
+*.so
+*.out
+test_echo
